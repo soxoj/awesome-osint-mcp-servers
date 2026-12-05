@@ -67,6 +67,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [TikTok Intelligence](https://github.com/willowswt/tiktok-intelligence-mcp) — Search public TikTok videos and inspect spoken transcripts, creator profile links and emails, video comments, brand tags, and audio trends without logging in. 6 tools; needs an Apify token (free monthly credit, paid plans). MCP: https://church-of-loujess--tiktok-intelligence-mcp.apify.actor/mcp
 - 💰 [LinkedIn Profile API](https://alphaosint.com/sources/linkedin-profile-api/) — Unofficial lookup of public LinkedIn person profiles by profile URL: name, headline, location, current company, work history, education and follower count. No LinkedIn login; hosted on Apify (OAuth or API token). MCP: https://mcp.apify.com/?tools=johnvc/linkedin-profile-api
 
+- 📦🆓💰 [PeopleSearch.im](https://peoplesearch.im/mcp) - Search professional profiles in plain English, enrich LinkedIn profile and company records, look up company employees, and find and verify work emails with no LinkedIn login. Hosted remote Streamable HTTP MCP (OAuth 2.1 or API key; 10 free credits on signup, one-time packs or monthly rollover plans, plus 6 x402 pay-per-call USDC routes) and stdio (`npx -y peoplesearch-mcp`). MCP: https://peoplesearch.im/api/mcp
+
 ## Network Scanning
 
 - 📦🆓💰 [Shodan](https://github.com/BurtTheCoder/mcp-shodan) — Query the Shodan API and CVEDB for IP reconnaissance, DNS operations, vulnerability tracking, and device discovery. Free tier available with limited queries, requires Shodan API key.
