@@ -66,6 +66,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [GitHub Developer & Commit Email OSINT](https://github.com/willowswt/github-developer-leads-mcp) — Extract public commit author emails via GitHub Atom feeds and patch inspection, plus linked profile bio, company, and personal site contacts. 2 tools; hosted on Apify (free monthly credit) or stdio (`npx -y github:willowswt/github-developer-leads-mcp`). MCP: https://mcp.apify.com/?tools=church_of_loujess/github-email-leads-scraper
 - 🆓💰 [TikTok Intelligence](https://github.com/willowswt/tiktok-intelligence-mcp) — Search public TikTok videos and inspect spoken transcripts, creator profile links and emails, video comments, brand tags, and audio trends without logging in. 6 tools; needs an Apify token (free monthly credit, paid plans). MCP: https://church-of-loujess--tiktok-intelligence-mcp.apify.actor/mcp
 
+- 📦🆓💰 [PeopleSearch.im](https://peoplesearch.im/mcp) - Search professional profiles in plain English, enrich LinkedIn profile and company records, look up company employees, and find and verify work emails with no LinkedIn login. Hosted remote Streamable HTTP MCP (OAuth 2.1 or API key; 10 free credits on signup, one-time packs or monthly rollover plans, plus 6 x402 pay-per-call USDC routes) and stdio (`npx -y peoplesearch-mcp`). MCP: https://peoplesearch.im/api/mcp
+
 ## Network Scanning
 
 - 📦🆓💰 [Shodan](https://github.com/BurtTheCoder/mcp-shodan) — Query the Shodan API and CVEDB for IP reconnaissance, DNS operations, vulnerability tracking, and device discovery. Free tier available with limited queries, requires Shodan API key.
