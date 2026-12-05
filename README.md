@@ -88,6 +88,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [WhoisFreaks](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) — 14 tools: live and historical WHOIS, reverse WHOIS, IP and ASN WHOIS, live, historical and reverse DNS, subdomains, domain discovery and availability, IP geolocation and security, and SSL lookups. Java (stdio) or Docker (SSE); API key with 500 free credits on signup, then paid plans.
 - 🆓 [OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check) — Finds registered domains imitating a brand's website (other TLDs, added words such as login or pay, .shop names used by fake stores, misspellings) and shows which resolve in DNS and what the front page shows. One read-only tool, hosted, no API key. MCP: https://openbait.com/api/mcp
 - 📦🆓💰 [NetAPI](https://github.com/coderockers/netapi-mcp) — Domain and IP intelligence: checks a domain or IP against NetAPI's compromised feed (phishing, sinkholed malware domains, IPs seen attacking honeypots), finds domains registered in the last 7 days by keyword, plus Top 1M rank and registrar and DNS provider stats. Domain and reverse IP lookups need a free account. MCP: https://mcp.netapi.com/mcp
+- 📦🆓💰 [Veille](https://github.com/veilleio/veille-mcp) — Email, domain, IP and phone risk checks: disposable and role addresses, SMTP deliverability, domain MX and history, VPN/proxy/Tor/datacenter IPs with owner and location, phone carrier and line type, plus EU VAT (VIES) and IBAN lookups. API key required; free tier. MCP: https://mcp.veille.io/
 
 ## Web Scraping
 
