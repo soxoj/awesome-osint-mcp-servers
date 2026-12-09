@@ -140,6 +140,10 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 ## Public Records & Compliance
 
+
+
+- 📦🆓💰 [SEC EDGAR Form D MCP](https://github.com/dvqn-neyugn/apify-mcp-actors) — Open-source Python MCP server (stdio & Apify Standby HTTP) querying official SEC EDGAR Form D and D/A private startup funding filings with structured XML parsing and investor/executive extraction. Hosted Apify MCP: https://apify.com/neyugn/sec-edgar-form-d-mcp
+
 - 🆓💰 [Carrier Ledger](https://github.com/equinoxaifinance-rgb/carrier-ledger-docs) — Look up U.S. trucking companies and freight brokers in FMCSA public records; every fact cites the FMCSA dataset it came from. Read-only, not affiliated with FMCSA. MCP: https://carrierledger.tryneverclosed.com/mcp
 - 🆓💰 [DataNexus MCP](https://smithery.ai/servers/dev-7bd0/mcp-server/) — Public records intelligence across 7 domains: domain recon (RDAP, DNS, SSL, subdomains, email security), patent search & inventor portfolios (EPO/WIPO), US government contract awards & vendor history (SAM.gov), regulatory filings & dockets (Regulations.gov + Federal Register), US/UK nonprofit 990 data & health scores, CVE/SBOM/EPSS vulnerability intelligence, and professional licence verification (NPI, FINRA, SAM exclusions). 55 tools, no API key required for free tier, hosted remote MCP.
 - 🆓💰 [Edgrapi](https://edgrapi.com) — Five official US sources on one key, as flat JSON: SAM.gov opportunities, USAspending awards, Grants.gov, House STOCK Act trades and SEC EDGAR filings. 19 read-only tools, each record links back to source. Congressional trades lag 45 days, House only. 50 free credits, then from $10/mo. MCP: https://api.edgrapi.com/mcp
