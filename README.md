@@ -30,6 +30,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - [Meta / Discovery](#meta--discovery)
 - [Blockchain Intelligence](#blockchain-intelligence)
 - [Market & Trading](#market--trading)
+- [OLEG x402 Security & Audit MCP Server](https://x402.fored.id) - Remote Streamable HTTP MCP server ([/mcp](https://x402.fored.id/mcp)) & HTTP 402 (Base USDC) API with 220 security, Solidity/MEV, GDPR/AI Act, JSON/CSV PII sanitizer, TLS/DNS, and GitHub audit tools ([docs](https://fored.id/audit)).
 
 ## SOCMINT
 
@@ -66,6 +67,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [GitHub Developer & Commit Email OSINT](https://github.com/willowswt/github-developer-leads-mcp) — Extract public commit author emails via GitHub Atom feeds and patch inspection, plus linked profile bio, company, and personal site contacts. 2 tools; hosted on Apify (free monthly credit) or stdio (`npx -y github:willowswt/github-developer-leads-mcp`). MCP: https://mcp.apify.com/?tools=church_of_loujess/github-email-leads-scraper
 - 🆓💰 [TikTok Intelligence](https://github.com/willowswt/tiktok-intelligence-mcp) — Search public TikTok videos and inspect spoken transcripts, creator profile links and emails, video comments, brand tags, and audio trends without logging in. 6 tools; needs an Apify token (free monthly credit, paid plans). MCP: https://church-of-loujess--tiktok-intelligence-mcp.apify.actor/mcp
 - 💰 [LinkedIn Profile API](https://alphaosint.com/sources/linkedin-profile-api/) — Unofficial lookup of public LinkedIn person profiles by profile URL: name, headline, location, current company, work history, education and follower count. No LinkedIn login; hosted on Apify (OAuth or API token). MCP: https://mcp.apify.com/?tools=johnvc/linkedin-profile-api
+- 📦🆓💰 [okdata](https://github.com/okdataapi/okdata) — Public posts, comments, profiles, transcripts and ad-library entries from TikTok, YouTube, Instagram, X and Reddit, plus Douyin, Xiaohongshu (RedNote), Weibo, Bilibili and WeChat, without logging in. 5 tools that find and call the underlying endpoints; OAuth or API key, small free credit, then pay per call. MCP: https://api.okdata.online/mcp
 
 ## Network Scanning
 
