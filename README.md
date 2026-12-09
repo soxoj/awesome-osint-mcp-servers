@@ -69,6 +69,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 ## Network Scanning
 
+- ☁️💰 [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools) — Remote x402 Base USDC MCP server (`https://x402.fored.id/mcp`) with 173 tools including DNS/TLS/X.509, RDAP, email anti-spoofing (SPF/DKIM/DMARC), HTTP headers, and domain recon audits.
 - 📦🆓💰 [Shodan](https://github.com/BurtTheCoder/mcp-shodan) — Query the Shodan API and CVEDB for IP reconnaissance, DNS operations, vulnerability tracking, and device discovery. Free tier available with limited queries, requires Shodan API key.
 - 📦🆓💰 [ZoomEye](https://github.com/zoomeye-ai/mcp_zoomeye) — Obtain network asset information by querying ZoomEye using dorks and other search parameters. 7-day free trial available, requires ZoomEye API key.
 - 📦🆓 [DNSTwist](https://github.com/BurtTheCoder/mcp-dnstwist) — DNS fuzzing tool that helps detect typosquatting, phishing, and corporate espionage.
