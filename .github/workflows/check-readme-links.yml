@@ -1,0 +1,23 @@
+name: Check README links
+
+# Weekly only. Link results are reported on the run; this workflow does not
+# open issues and does not run on push or pull_request.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check-readme-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check README links
+        run: bash .github/scripts/check-readme-links.sh README.md
