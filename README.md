@@ -188,6 +188,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 - 🆓💰 [BGPT MCP](https://bgpt.pro/mcp/) — Scientific paper search with structured full-text evidence: methods, sample sizes, results, limitations, quality scores, and falsification prompts. Useful for claim verification and literature OSINT. Remote MCP + REST. Free tier: 50 results, then $0.02 per result. MCP: https://bgpt.pro/mcp/sse
 - 🆓 [StatOrigin](https://statorigin.org/) — Free, verified statistics for 32 industries; every figure cites its primary source (publisher, report, page and quote), useful for claim verification and citation checking. Remote streamable-HTTP MCP: https://statorigin.org/mcp
+- 📦🆓 [ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) — 行业热点与新闻情报聚合：latest / 关键词检索 / 热点话题 / 故事 / 日报 / 周报 / 月报 / 图集，共 8 个 myhot_* 工具。MIT，零鉴权、零配置，远程 Streamable HTTP。MCP: https://ainews.pcfox.cn/api/mcp
 
 ## Media Verification & Provenance
 
