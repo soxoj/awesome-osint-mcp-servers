@@ -116,6 +116,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 ## Company Intelligence
 
+- 🆓💰 [Leadsets](https://www.leadsets.ai/mcp) — Hosted B2B people and company data: search people by title, company and location, search companies, enrich a person or company, verify a work email, and scrape a company's public site and careers page. 8 tools (counted from our own server after OAuth sign-in), all on-topic except `get_usage`. Free tier, then paid plans. MCP: https://mcp.leadsets.ai
 - 📦🆓💰 [CompanyScope](https://github.com/Stewyboy1990/companyscope-mcp) — Company intelligence aggregating data from 8 public sources (Wikipedia, SEC EDGAR, OpenCorporates, RDAP, GitHub, and more) for corporate reconnaissance. Free tier 25 calls/day, pay-per-use tier on Apify.
 - 📦🆓 [StockScope](https://github.com/Stewyboy1990/stockscope-mcp) — SEC EDGAR financial intelligence for stock research. Revenue, net income, margins, filings, and company comparisons for any US public company. Free, no API key needed.
 - 🆓💰 [FilingFirehose](https://filingfirehose.com/mcp) — Hosted SEC EDGAR MCP for any US ticker: 8-K body-text parsing (catches buried items beyond what the filer reported), 10-K / 10-Q / S-3 / Schedule 13D reads, forensic risk scoring (LOW/MODERATE/ELEVATED/HIGH), and cyber-incident tracking. Free public endpoints + paid tiers from $9/mo. MCP: https://filingfirehose.com/mcp
