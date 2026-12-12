@@ -70,6 +70,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [Fetchproof](https://github.com/slurpsyrup/fetchproof-mcp) — Public profiles, posts, comments, followers and transcripts from TikTok, Instagram, YouTube, Facebook, X, Reddit, Telegram and a dozen more platforms, plus Meta Ad Library and Google Ads Transparency lookups and likely YouTube video sponsors. No logins. 130+ tools, a few off-topic (music catalogs). API key, 100 free credits. stdio (`npx -y @fetchproof/mcp`)
 - 📦💰 [OSINT.SX](https://github.com/osintsx/osintsx-mcp) — Which of hundreds of sites an email address, phone number or username is registered on, with the profile details each site shows, plus X username history, Steam, Epic Games, Google (Gaia ID) and Microsoft lookups and Instagram/TikTok share-link traces. 8 tools; needs a paid OSINT.SX API key. stdio (`npx -y osintsx-mcp`)
 
+- 📦🆓💰 [PeopleSearch.im](https://peoplesearch.im/mcp) - Search professional profiles in plain English, enrich LinkedIn profile and company records, look up company employees, and find and verify work emails with no LinkedIn login. Hosted remote Streamable HTTP MCP (OAuth 2.1 or API key; 10 free credits on signup, one-time packs or monthly rollover plans, plus 6 x402 pay-per-call USDC routes) and stdio (`npx -y peoplesearch-mcp`). MCP: https://peoplesearch.im/api/mcp
+
 ## Network Scanning
 
 - 📦🆓💰 [Shodan](https://github.com/BurtTheCoder/mcp-shodan) — Query the Shodan API and CVEDB for IP reconnaissance, DNS operations, vulnerability tracking, and device discovery. Free tier available with limited queries, requires Shodan API key.
