@@ -20,4 +20,7 @@ jobs:
           persist-credentials: false
 
       - name: Check README links
-        run: bash .github/scripts/check-readme-links.sh README.md
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          fail: true
+          args: --verbose --no-progress --accept 100..=403,405..=409,411..=999 --accept-timeouts README.md
