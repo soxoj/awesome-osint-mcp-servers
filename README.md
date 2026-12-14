@@ -227,6 +227,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 ## Market & Trading
 
 - 🆓💰 [Helium MCP](https://heliumtrades.com/mcp-page/) — News-source bias scoring with the quotes behind each score across 5,000+ sources, article and balanced-story search, a meme database searchable by OCR text, plus ML options pricing and ranked trade strategies. 10 tools. Free: 50 queries, no sign-up, then $0.02 per query. MCP: https://heliumtrades.com/mcp
+- 📦🆓💰 [Sharp](https://github.com/adityawirawan002/sharp-radar) — Polymarket whale-flow and multi-wallet cluster intelligence plus UMA Optimistic Oracle dispute tracking (live disputed markets and active 2-hour challenge windows). 4 tools. Free read-only tier (no sign-up), optional USDC Pro pass for full unmasked wallets and webhooks. MCP: https://sharp.monis.dpdns.org/mcp
 
 ## Contributing
 
