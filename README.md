@@ -118,6 +118,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 ## Company Intelligence
 
+- 🆓💰 [RadarBG Agent Tools MCP](https://github.com/Radarbg/radar-mcp-server) — Hosted remote MCP for company intelligence and compliance OSINT: OFAC/EU/UK sanctions screening, GLEIF LEI, EU VAT VIES, domain security (SSL/DNS/RDAP), email SPF/DMARC/DKIM audit, plus 1,100+ deterministic APIs (crypto/Polymarket, FDA recalls, Shodan/CVE). 100-call free trial API key, $5 prepaid pass or pay-per-call x402 USDC. MCP: https://radarbg.com/mcp
 - 🆓💰 [Leadsets](https://www.leadsets.ai/mcp) — Hosted B2B people and company data: search people by title, company and location, search companies, enrich a person or company, verify a work email, and scrape a company's public site and careers page. 8 tools. Free tier, then paid plans. MCP: https://mcp.leadsets.ai
 - 📦🆓💰 [CompanyScope](https://github.com/Stewyboy1990/companyscope-mcp) — Company intelligence aggregating data from 8 public sources (Wikipedia, SEC EDGAR, OpenCorporates, RDAP, GitHub, and more) for corporate reconnaissance. Free tier 25 calls/day, pay-per-use tier on Apify.
 - 📦🆓 [StockScope](https://github.com/Stewyboy1990/stockscope-mcp) — SEC EDGAR financial intelligence for stock research. Revenue, net income, margins, filings, and company comparisons for any US public company. Free, no API key needed.
