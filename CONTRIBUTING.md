@@ -12,6 +12,7 @@ Out of scope, even if well-built:
 - SEO, marketing, or growth tooling.
 - Consumer shopping / e-commerce APIs.
 - Outreach and account automation, and lead generation (see below).
+- Competitive intelligence for sellers and marketers: price and product monitoring, discount and launch tracking, ad and app spy tools. Tying a store or site to its owner (contacts, shared analytics or pixel IDs) is fine when that's what the server is built for.
 
 **Mostly off-topic servers.** If fewer than a quarter of a server's tools are OSINT — we count them from `tools/list`, not from the description — and the same PR also went to lists that have nothing to do with OSINT, we decline. We want to recommend servers built for investigation, not serve as a distribution channel for general-purpose ones.
 
