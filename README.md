@@ -69,6 +69,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [okdata](https://github.com/okdataapi/okdata) — Public posts, comments, profiles, transcripts and ad-library entries from TikTok, YouTube, Instagram, X and Reddit, plus Douyin, Xiaohongshu (RedNote), Weibo, Bilibili and WeChat, without logging in. 5 tools that find and call the underlying endpoints; OAuth or API key, small free credit, then pay per call. MCP: https://api.okdata.online/mcp
 - 📦🆓💰 [Fetchproof](https://github.com/slurpsyrup/fetchproof-mcp) — Public profiles, posts, comments, followers and transcripts from TikTok, Instagram, YouTube, Facebook, X, Reddit, Telegram and a dozen more platforms, plus Meta Ad Library and Google Ads Transparency lookups and likely YouTube video sponsors. No logins. 130+ tools, a few off-topic (music catalogs). API key, 100 free credits. stdio (`npx -y @fetchproof/mcp`)
 - 📦💰 [OSINT.SX](https://github.com/osintsx/osintsx-mcp) — Which of hundreds of sites an email address, phone number or username is registered on, with the profile details each site shows, plus X username history, Steam, Epic Games, Google (Gaia ID) and Microsoft lookups and Instagram/TikTok share-link traces. 8 tools; needs a paid OSINT.SX API key. stdio (`npx -y osintsx-mcp`)
+- 🆓💰 [DataForTok](https://datafortok.com) — TikTok MCP server: public TikTok profiles and videos as JSON, read without a TikTok login, plus job and account status tools. Hosted, OAuth or API key; free credits on signup, then paid packs. MCP: https://api.datafortok.com/mcp
 
 ## Network Scanning
 
