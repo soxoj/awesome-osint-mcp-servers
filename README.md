@@ -116,6 +116,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [SpecStream MCP](https://specstream.ai/docs/mcp) — Web search (`search_web`) that holds `site:`, `filetype:` and `after:`/`before:` on every result, and page reads as Markdown (`read_pages`) that fall back to an archived copy when a page is gone. 4 tools on this address. Requires an API key; free credit for new accounts. MCP: https://api.specstream.ai/mcp?tools=search
 - 🆓 [Scaff Search](https://search.scaff.dev) — One read-only `web_search` tool (query, result count, language) over a meta-search of several engines, returning titles, URLs and snippets. Free, no signup or API key; every request is logged for up to 12 months, so do not send anything private. MCP: https://search.scaff.dev/mcp
 
+- 📦🆓💰 [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) — Open-source (MIT) passive web/GEO technical audit MCP server (`npx -y supaseo-mcp`): inspects `robots.txt` across 16 AI crawlers, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud AI citation tracking.
+
 ## Company Intelligence
 
 - 🆓💰 [Leadsets](https://www.leadsets.ai/mcp) — Hosted B2B people and company data: search people by title, company and location, search companies, enrich a person or company, verify a work email, and scrape a company's public site and careers page. 8 tools. Free tier, then paid plans. MCP: https://mcp.leadsets.ai
