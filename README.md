@@ -148,6 +148,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [W System EU Business Data](https://github.com/wsystemdev/eu-business-data-mcp) — EU counterparty checks from official sources: VAT numbers via VIES (with national-register fallback when VIES is down), EORI via EC EOS, company-register lookup, EU/UN/OFAC/UK sanctions screening, one-call KYB and a due-diligence report. Roughly half the tools are e-invoicing. Free daily calls without a key, paid plans. MCP: https://api.wsystem.dev/mcp/
 - 💰 [Kausate](https://docs.kausate.com/ai-assistants) — Real-time company data from official company registers worldwide: company search, register reports, legal representatives, shareholders and beneficial owners, filed financials, original register documents and change monitoring. Requires a Kausate account (OAuth); sandbox available. MCP: https://mcp.kausate.com/mcp
 - 🆓💰 [MentionFox](https://mentionfox.com) — Cited research on a company or person: snapshots, full reports, credential checks and mention scans, each claim with its source. Free monthly credits, then paid; account sign-in or a personal key. MCP: https://mentionfox.com/mcp
+- 💰 [traxy](https://traxy.ai) - AI GTM engine for B2B teams: find B2B leads, run ICP prospecting MCP workflows, enrich accounts and contacts, and surface buyers talking about relevant problems via OAuth MCP. Repo: https://github.com/traxy-ai/traxy-plugin | MCP: https://api.traxy.ai/api/v1/mcp
 
 ## Public Records & Compliance
 
