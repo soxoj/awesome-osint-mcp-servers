@@ -96,6 +96,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [NetAPI](https://github.com/coderockers/netapi-mcp) — Domain and IP intelligence: checks a domain or IP against NetAPI's compromised feed (phishing, sinkholed malware domains, IPs seen attacking honeypots), finds domains registered in the last 7 days by keyword, plus Top 1M rank and registrar and DNS provider stats. Domain and reverse IP lookups need a free account. MCP: https://mcp.netapi.com/mcp
 - 📦🆓💰 [Veille](https://github.com/veilleio/veille-mcp) — Email, domain, IP and phone risk checks: disposable and role addresses, SMTP deliverability, domain MX and history, VPN/proxy/Tor/datacenter IPs with owner and location, phone carrier and line type, plus EU VAT (VIES) and IBAN lookups. API key required; free tier. MCP: https://mcp.veille.io/
 
+- 📦🆓 [DMARCPulse](https://github.com/karimdjermoun-svg/dmarcpulse-mcp) — Live DNS inspection for DMARC, SPF, DKIM, BIMI, MX, and MTA-STS records to assess domain email authentication, spoofing risk, and deliverability posture. MIT-licensed local stdio MCP server (`npx -y dmarcpulse-mcp`); no API key required.
+
 ## Web Scraping
 
 - 🆓💰 [Anysite](https://anysite.io/mcp/) — Live structured data from 900+ sources (LinkedIn, X, Instagram, Reddit, YouTube, GitHub, company registries, SEC, etc.): `discover` endpoints, `execute` them, then filter, merge and export results server-side. 7-day free trial (card required), then from $30/month. MCP: https://mcp.anysite.io/mcp
