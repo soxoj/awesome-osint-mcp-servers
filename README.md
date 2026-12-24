@@ -212,6 +212,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [Eikino](https://eikino.com) — Find where a photo or video was filmed from still frames, and check frames for signs of AI generation (likelihood, score, and visible artifacts). Hosted Streamable HTTP; API key from the account page (listing tools works without one); free daily checks then paid packs. MCP: https://eikino.com/mcp
 - 💰 [Google Lens API](https://alphaosint.com/sources/google-lens-api/) — Unofficial Google Lens reverse image search from an image URL, upload or base64: visually similar images, or every page carrying the exact same image, each with title, source site, page link and thumbnail. Hosted on Apify (OAuth or API token). MCP: https://mcp.apify.com/?tools=johnvc/google-lens-api
 - 💰 [Yandex Reverse Image Search](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/yandex-reverse-image-search) — Unofficial Yandex reverse image search from a public image URL: pages where the image appears, visually similar images, other sizes, image tags and matching shop products. Hosted on Apify (OAuth or API token). MCP: https://mcp.apify.com/?tools=johnvc/yandex-reverse-image-search
+- 📦🆓 [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) — Offline PDF redaction and provenance inspection: checks local PDFs for unstripped text under black-box overlays, metadata, and incremental-save history (plus two unrelated voice-benchmark tools). Read-only, no key. stdio (`npx -y @sophon-llc/sophon-mcp`)
 
 ## Meta / Discovery
 
