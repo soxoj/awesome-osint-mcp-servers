@@ -118,6 +118,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [SearchApi MCP](https://www.searchapi.io/integrations/mcp) — Google web, News, Scholar, Patents, Lens, Maps reviews and Ads Transparency, plus Bing, YouTube, Reddit, TikTok, Facebook, Instagram and LinkedIn, as structured JSON. 200+ tools, about half of them shopping and travel. Requires an account (OAuth or token); free tier. MCP: https://www.searchapi.io/mcp
 - 🆓💰 [SpecStream MCP](https://specstream.ai/docs/mcp) — Web search (`search_web`) that holds `site:`, `filetype:` and `after:`/`before:` on every result, and page reads as Markdown (`read_pages`) that fall back to an archived copy when a page is gone. 4 tools on this address. Requires an API key; free credit for new accounts. MCP: https://api.specstream.ai/mcp?tools=search
 - 🆓 [Scaff Search](https://search.scaff.dev) — One read-only `web_search` tool (query, result count, language) over a meta-search of several engines, returning titles, URLs and snippets. Free, no signup or API key; every request is logged for up to 12 months, so do not send anything private. MCP: https://search.scaff.dev/mcp
+- 🆓💰 [PipFeed](https://pipfeed.com/) — Extract the title, text and Markdown (when the page yields it) of a news article or blog post from its URL, to keep a readable copy of a source. Requires an API.market key; 7-day free trial, then paid. MCP: https://prod.api.market/api/mcp/pipfeed/parse
 
 ## Company Intelligence
 
