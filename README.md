@@ -72,6 +72,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [SocialToAI](https://socialtoai.com) — Hosted MCP server for investigating public conversation on Reddit, TikTok, X, Douyin, Xiaohongshu and other networks: search, comment threads, user profiles and trending boards, each result linked to its post. Email sign-in over OAuth; paid by prepaid credit after a small free grant. MCP: https://mcp.socialtoai.com/mcp
 - 📦🆓💰 [ScrapingRabbit](https://github.com/scrapingrabbit/scrapingrabbit-mcp) — Public profiles, posts, comments and video transcripts from TikTok, YouTube, X, Threads, Bluesky, Telegram, Weibo and more, with no account on those platforms. 170+ tools, under half of them social lookups; the rest cover search, maps, shopping and finance. API key, free credits on signup, then paid. stdio (`npx -y scrapingrabbit-mcp`)
 
+- 📦🆓 [TeleFindr Telegram OSINT](https://github.com/clarkai966/telefindr-telegram-mcp) — Search 3.1M+ public Telegram channels, supergroups and 156M+ indexed posts across 6 languages, inspect fake-subscriber engagement ratios (ERR), and trace earliest Solana/EVM contract mentions via zero-key remote HTTP (`https://telefindr.com/mcp`) or local stdio MCP.
+
 ## Network Scanning
 
 - 📦🆓💰 [Shodan](https://github.com/BurtTheCoder/mcp-shodan) — Query the Shodan API and CVEDB for IP reconnaissance, DNS operations, vulnerability tracking, and device discovery. Free tier available with limited queries, requires Shodan API key.
