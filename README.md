@@ -119,6 +119,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [SearchApi MCP](https://www.searchapi.io/integrations/mcp) — Google web, News, Scholar, Patents, Lens, Maps reviews and Ads Transparency, plus Bing, YouTube, Reddit, TikTok, Facebook, Instagram and LinkedIn, as structured JSON. 200+ tools, about half of them shopping and travel. Requires an account (OAuth or token); free tier. MCP: https://www.searchapi.io/mcp
 - 🆓💰 [SpecStream MCP](https://specstream.ai/docs/mcp) — Web search (`search_web`) that holds `site:`, `filetype:` and `after:`/`before:` on every result, and page reads as Markdown (`read_pages`) that fall back to an archived copy when a page is gone. 4 tools on this address. Requires an API key; free credit for new accounts. MCP: https://api.specstream.ai/mcp?tools=search
 - 🆓 [Scaff Search](https://search.scaff.dev) — One read-only `web_search` tool (query, result count, language) over a meta-search of several engines, returning titles, URLs and snippets. Free, no signup or API key; every request is logged for up to 12 months, so do not send anything private. MCP: https://search.scaff.dev/mcp
+- 🆓💰 [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) — Public web recon: Chrome extension manifest permission audits, App/Play Store metadata, Y Combinator founder and company lookups, Korean Naver Blog full text and KRX company financials, and domain metadata/TLS checks; a third of the tools cover retail and market data. Free tier without a key, then pay-per-call. MCP: https://r7ai.xyz/mcp
 
 ## Company Intelligence
 
