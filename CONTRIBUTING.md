@@ -11,8 +11,14 @@ Out of scope, even if well-built:
 - Generic crypto/market trading, price feeds, or DeFi data with no investigative use.
 - SEO, marketing, or growth tooling.
 - Consumer shopping / e-commerce APIs.
+- Outreach and account automation, and lead generation (see below).
+- Competitive intelligence for sellers and marketers: price and product monitoring, discount and launch tracking, ad and app spy tools. Tying a store or site to its owner (contacts, shared analytics or pixel IDs) is fine when that's what the server is built for.
 
 **Mostly off-topic servers.** If fewer than a quarter of a server's tools are OSINT — we count them from `tools/list`, not from the description — and the same PR also went to lists that have nothing to do with OSINT, we decline. We want to recommend servers built for investigation, not serve as a distribution channel for general-purpose ones.
+
+**Outreach and account automation.** OSINT tools look things up. We don't list servers whose main job is to act through accounts: cold or mass messaging, chat broadcasts, auto-joining groups and channels, running fleets of accounts with warm-up, proxy rotation and spam-block handling, or auto-posting and engagement. Scraping a group's members or message authors to build a base for outreach counts too, even if that one tool looks like OSINT on its own. A server that mostly searches and reads public data and can also post from your own account is fine, as long as the entry says it writes (LinkMCP is an example).
+
+**Lead generation.** Servers built to fill sales lists are out too: finding prospects by job title or industry, pulling emails, phones and tech stack from company domains in bulk, or scraping business directories and maps for leads. Looking up a specific person or company the way an investigator would is fine, even through a commercial data provider. We judge by what the server is built for, not by any single tool.
 
 If in doubt, ask: would an investigator or a security researcher doing recon use this to learn something about a person, company, domain, address, or attack surface? If not, it probably doesn't belong here.
 
