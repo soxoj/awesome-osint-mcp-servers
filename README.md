@@ -190,6 +190,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓💰 [OffSeq Threat Radar](https://radar.offseq.com/api-docs?tab=mcp) — Corpus of public vulnerability and threat reporting (CVE, CISA KEV, ENISA EUVD, EPSS, public exploits, news) and indicators from threat reports: search it, pull one CVE in full, check IPs, domains, URLs and hashes, get a dated landscape briefing. 4 of 12 tools; the other 8 track your own hosts, SBOMs and patch decisions. Needs an API key (free account). MCP: https://radar.offseq.com/mcp
 - 🆓💰 [CheckLeaked](https://checkleaked.cc/developers) — Breach-data lookups by email, username, phone, domain or hash, stealer-log search, hash cracking, k-anonymity password checks, IP/WHOIS lookups and breach monitoring. 40+ tools, about two thirds OSINT (the rest: account, webhooks, site info). API key or OAuth, free tier. MCP: https://mcp.checkleaked.cc/mcp
 - 📦🆓 [Scanify](https://github.com/techkar1m/scanify-mcp) — Checks a URL before an agent opens it: follows the redirect chain and reports domain age, registrar, TLS certificate and look-alike brand names, with an allow, review or block verdict and the reasons. Also checks sign-in and payment pages. Free without a key. MCP: https://mcp.scanify.to/mcp
+- 🆓 [HARD](https://hard.fyi/agents/) — Check a message, link or phone number for a scam, and check a company domain for lookalikes and misused brand names before an agent signs in. 2 tools, no sign-in. MCP: https://api.hard.fyi/mcp
+
 
 ## Geospatial & Geopolitical Intelligence
 
