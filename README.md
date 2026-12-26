@@ -236,6 +236,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 ## Market & Trading
 
 - 🆓💰 [Helium MCP](https://heliumtrades.com/mcp-page/) — News-source bias scoring with the quotes behind each score across 5,000+ sources, article and balanced-story search, a meme database searchable by OCR text, plus ML options pricing and ranked trade strategies. 10 tools. Free: 50 queries, no sign-up, then $0.02 per query. MCP: https://heliumtrades.com/mcp
+- 🆓 [FinHot](https://finhot.wangdada8208.xyz/en/agent) — Bilingual (EN/ZH) China and global financial, company, macro, and regulatory news with original source links and multi-source event grouping. 7 read-only tools; free, no API key or account. Hosted backend; MIT docs at [GitHub](https://github.com/wangdada8208/finhot-mcp). MCP: https://finhot.wangdada8208.xyz/api/mcp
 
 ## Contributing
 
