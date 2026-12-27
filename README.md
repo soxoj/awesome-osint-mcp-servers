@@ -245,3 +245,4 @@ Contributions are welcome! Please open a pull request to add a new OSINT MCP ser
 ## License
 
 [MIT](LICENSE)
+- 📦🆓 [Fixlane Security](https://github.com/lightsmite/fixlane-plugin) — Public read-only remote MCP server (`https://fixlane.poparecon.com/mcp`, no API key) checking developer software, packages, and CVEs against known exploited security incidents with reviewed fix procedures.
