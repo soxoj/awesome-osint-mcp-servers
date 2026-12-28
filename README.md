@@ -212,6 +212,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 - 🆓💰 [BGPT MCP](https://bgpt.pro/mcp/) — Scientific paper search with structured full-text evidence: methods, sample sizes, results, limitations, quality scores, and falsification prompts. Useful for claim verification and literature OSINT. Remote MCP + REST. Free tier: 50 results, then $0.02 per result. MCP: https://bgpt.pro/mcp/sse
 - 🆓 [StatOrigin](https://statorigin.org/) — Free, verified statistics for 32 industries; every figure cites its primary source (publisher, report, page and quote), useful for claim verification and citation checking. Remote streamable-HTTP MCP: https://statorigin.org/mcp
+- 🆓💰 [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Full-text prior-art search across 6.2M US (1976+) and EP (Dec 1978+) mechanical patents returning verbatim passages and full patent texts. Free anonymous Streamable HTTP endpoint (no signup or API key); optional paid claim charts ($30 starter credit). MCP: https://iptorch.com/mcp/open
 
 ## Media Verification & Provenance
 
