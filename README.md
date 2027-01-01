@@ -175,6 +175,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓 [ZeroLog Public Records Observatory](https://records.zerolog.ch/) — Search official Swiss and European public records: procurement tenders and contract awards, legislation, organisations, cantonal entities, and record version history with source provenance. Read-only, free, no account or API key. MCP: https://records.zerolog.ch/mcp
 - 🆓 [Seal GxP MCP](https://github.com/opvia/seal-gxp-mcp) — Look up drug and medical device makers in official regulator records: FDA warning letters, recalls, MAUDE device reports, 510(k) and PMA approvals, complete response letters, 503B compounding facilities and drug shortages, plus EU and UK GMP non-compliance reports. Free, no account or API key. MCP: https://seal.run/api/mcp
 - 🆓💰 [Neuramance Verify](https://verify.neuramance.com) — Screen people and companies against US lists: HHS OIG exclusions (LEIE) for healthcare providers, with an NPI registry check, OFAC sanctions and the BIS Consolidated Screening List. Also SEC XBRL financials by ticker and Federal Register rules. No API key for up to 3 names per call; FDA lookups are paid per call. MCP: https://verify.neuramance.com/mcp
+- 💰 [TrustVerify](https://trustverify.co.uk) — Create identity checks, screen names for sanctions and PEPs, and check UK companies. Needs an API key. MCP: https://mcp.trustverify.co.uk/mcp
 
 ## Threat Intelligence
 
