@@ -156,6 +156,8 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 🆓 [Folio](https://folio.ordalie.com) — Company lookup in public registers by name, SIREN, UK company number, CIK or LEI: directors, filings, accounts and ownership links, plus name checks against sanctions and debarment lists. Most detailed for France; some countries only have GLEIF LEI data. 5 read-only tools, one of them French market statistics. No key. MCP: https://folio.ordalie.com/mcp
 - 📦🆓 [KontragentPro MCP](https://github.com/kontragentpro/kontragentpro-mcp) — Russian companies and sole proprietors by INN, OGRN or name from official open registries: EGRUL/EGRIP records, founders and directors, financial statements, FSSP enforcement proceedings, bankruptcies, Prosecutor General inspections and 44-FZ public contracts. 7 lookup tools plus a key-quota check; small keyless limit, free key 100 requests/day. stdio (`uvx kontragentpro-mcp`)
 
+- 🆓 [CorpCodex](https://corpcodex.com) — Researches 50+ large US companies through SEC filings, lobbying disclosures, court cases, and FEC records, with primary-source citations. Guests can access raw data without a key; a free tier adds AI summaries. MCP: https://corpcodex.com/api/mcp
+
 ## Public Records & Compliance
 
 - 🆓💰 [AI Layoffs](https://ailayoffs.org/data#mcp) — Layoff and closing notices US employers file with their states (WARN Act): search by employer, state and date, or check up to 100 companies at once by name, domain or ticker. Also a source-cited record of job cuts linked to AI. About half the tools are lookups; the rest are severance and notice calculators and recruiter feeds. No key needed; paid plans. MCP: https://ailayoffs.org/mcp
