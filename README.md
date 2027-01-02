@@ -74,6 +74,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓💰 [ScrapingRabbit](https://github.com/scrapingrabbit/scrapingrabbit-mcp) — Public profiles, posts, comments and video transcripts from TikTok, YouTube, X, Threads, Bluesky, Telegram, Weibo and more, with no account on those platforms. 170+ tools, under half of them social lookups; the rest cover search, maps, shopping and finance. API key, free credits on signup, then paid. stdio (`npx -y scrapingrabbit-mcp`)
 - 🆓💰 [ScraperSocial](https://scrapersocial.com/mcp/) — Public profiles, posts, comment threads, hashtag and keyword search, and video transcripts from TikTok, Instagram, LinkedIn, X, Facebook, Threads, Reddit and more, without an account on those platforms. 14 read-only tools; one of them also reaches shopping, maps and app store data. Hosted, OAuth or API key; free tier, then paid plans. MCP: https://mcp.scrapersocial.com
 - 📦🆓 [TeleFindr Telegram OSINT](https://github.com/clarkai966/telefindr-telegram-mcp) — Keyword search for public Telegram channels and supergroups in six languages (en, ru, ar, es, pt, fa), with member counts. 1 tool, no key needed. MCP: https://telefindr.com/mcp
+- 🆓💰 [Weir](https://weirapp.io/x-mcp-server) — Read-only X (Twitter): earlier versions of an edited post, an account's country and username changes, search by date, replies, quotes, followers, Lists, Spaces and Articles. Hosted, OAuth or an API key, no X account needed; free monthly credits, then paid packs. MCP: https://api.weirapp.io/mcp
 
 ## Network Scanning
 
